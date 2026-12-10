@@ -2,199 +2,199 @@
  "baa10y": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:07+00:00",
-  "last_obs": "2026-12-07"
+  "last_fetch": "2026-12-10T01:28:09+00:00",
+  "last_obs": "2026-12-08"
  },
  "bamlh0a0hym2": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:08+00:00",
-  "last_obs": "2026-12-07"
+  "last_fetch": "2026-12-10T01:28:10+00:00",
+  "last_obs": "2026-12-08"
  },
  "bcnsdodns": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:04+00:00",
+  "last_fetch": "2026-12-10T01:28:07+00:00",
   "last_obs": "2026-04-01"
  },
  "btcusd": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:19+00:00",
+  "last_fetch": "2026-12-10T01:28:17+00:00",
   "last_obs": "2026-12-09"
  },
  "cfnai": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:12+00:00",
+  "last_fetch": "2026-12-10T01:28:12+00:00",
   "last_obs": "2026-10-01"
  },
  "cmdebt": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:03+00:00",
+  "last_fetch": "2026-12-10T01:28:06+00:00",
   "last_obs": "2026-04-01"
  },
  "cpiaucsl": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:15+00:00",
+  "last_fetch": "2026-12-10T01:28:13+00:00",
   "last_obs": "2026-10-01"
  },
  "cpilfesl": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:07+00:00",
+  "last_fetch": "2026-12-10T01:28:09+00:00",
   "last_obs": "2026-10-01"
  },
  "dfii10": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:07+00:00",
-  "last_obs": "2026-12-07"
+  "last_fetch": "2026-12-10T01:28:09+00:00",
+  "last_obs": "2026-12-08"
  },
  "drtscilm": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:04+00:00",
+  "last_fetch": "2026-12-10T01:28:07+00:00",
   "last_obs": "2026-10-01"
  },
  "dtwexbgs": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:11+00:00",
+  "last_fetch": "2026-12-10T01:28:11+00:00",
   "last_obs": "2026-12-04"
  },
  "dtwexm": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:12+00:00",
+  "last_fetch": "2026-12-10T01:28:12+00:00",
   "last_obs": "2019-12-31"
  },
  "fedfunds": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:06+00:00",
+  "last_fetch": "2026-12-10T01:28:08+00:00",
   "last_obs": "2026-11-01"
  },
  "gdp": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:03+00:00",
+  "last_fetch": "2026-12-10T01:28:06+00:00",
   "last_obs": "2026-07-01"
  },
  "jtsjol": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:16+00:00",
+  "last_fetch": "2026-12-10T01:28:14+00:00",
   "last_obs": "2026-10-01"
  },
  "m2sl": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:04+00:00",
+  "last_fetch": "2026-12-10T01:28:07+00:00",
   "last_obs": "2026-10-01"
  },
  "margin_debt": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:21+00:00",
+  "last_fetch": "2026-12-10T01:28:19+00:00",
   "last_obs": "2026-05-01"
  },
  "ncbeilq027s": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:03+00:00",
+  "last_fetch": "2026-12-10T01:28:05+00:00",
   "last_obs": "2026-04-01"
  },
  "payems": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:16+00:00",
+  "last_fetch": "2026-12-10T01:28:14+00:00",
   "last_obs": "2026-11-01"
  },
  "ppiaco": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:16+00:00",
+  "last_fetch": "2026-12-10T01:28:13+00:00",
   "last_obs": "2026-10-01"
  },
  "rrpontsyd": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:06+00:00",
-  "last_obs": "2026-12-08"
+  "last_fetch": "2026-12-10T01:28:08+00:00",
+  "last_obs": "2026-12-09"
  },
  "rsp": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:17+00:00",
-  "last_obs": "2026-12-08"
+  "last_fetch": "2026-12-10T01:28:15+00:00",
+  "last_obs": "2026-12-09"
  },
  "sahmrealtime": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:12+00:00",
+  "last_fetch": "2026-12-10T01:28:12+00:00",
   "last_obs": "2026-11-01"
  },
  "shiller_cape": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:20+00:00",
+  "last_fetch": "2026-12-10T01:28:19+00:00",
   "last_obs": "2026-07-01"
  },
  "spx": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:17+00:00",
-  "last_obs": "2026-12-07"
+  "last_fetch": "2026-12-10T01:28:15+00:00",
+  "last_obs": "2026-12-08"
  },
  "spy": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:17+00:00",
-  "last_obs": "2026-12-08"
+  "last_fetch": "2026-12-10T01:28:15+00:00",
+  "last_obs": "2026-12-09"
  },
  "t10y2y": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:08+00:00",
-  "last_obs": "2026-12-08"
+  "last_fetch": "2026-12-10T01:28:10+00:00",
+  "last_obs": "2026-12-09"
  },
  "t10y3m": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:09+00:00",
-  "last_obs": "2026-12-08"
+  "last_fetch": "2026-12-10T01:28:11+00:00",
+  "last_obs": "2026-12-09"
  },
  "unrate": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:16+00:00",
+  "last_fetch": "2026-12-10T01:28:14+00:00",
   "last_obs": "2026-11-01"
  },
  "usrec": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:15+00:00",
+  "last_fetch": "2026-12-10T01:28:13+00:00",
   "last_obs": "2026-11-01"
  },
  "vixcls": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:11+00:00",
-  "last_obs": "2026-12-07"
+  "last_fetch": "2026-12-10T01:28:11+00:00",
+  "last_obs": "2026-12-08"
  },
  "walcl": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:04+00:00",
+  "last_fetch": "2026-12-10T01:28:07+00:00",
   "last_obs": "2026-12-02"
  },
  "wtregen": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-09T05:54:05+00:00",
+  "last_fetch": "2026-12-10T01:28:08+00:00",
   "last_obs": "2026-12-02"
  }
 }
