@@ -2,199 +2,199 @@
  "baa10y": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:44+00:00",
+  "last_fetch": "2026-12-19T15:52:54+00:00",
   "last_obs": "2026-12-17"
  },
  "bamlh0a0hym2": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:44+00:00",
+  "last_fetch": "2026-12-19T15:52:54+00:00",
   "last_obs": "2026-12-17"
  },
  "bcnsdodns": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:41+00:00",
+  "last_fetch": "2026-12-19T15:52:51+00:00",
   "last_obs": "2026-07-01"
  },
  "btcusd": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:51+00:00",
-  "last_obs": "2026-12-18"
+  "last_fetch": "2026-12-19T15:53:00+00:00",
+  "last_obs": "2026-12-19"
  },
  "cfnai": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:47+00:00",
+  "last_fetch": "2026-12-19T15:52:57+00:00",
   "last_obs": "2026-10-01"
  },
  "cmdebt": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:41+00:00",
+  "last_fetch": "2026-12-19T15:52:50+00:00",
   "last_obs": "2026-07-01"
  },
  "cpiaucsl": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:47+00:00",
+  "last_fetch": "2026-12-19T15:52:57+00:00",
   "last_obs": "2026-11-01"
  },
  "cpilfesl": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:43+00:00",
+  "last_fetch": "2026-12-19T15:52:53+00:00",
   "last_obs": "2026-11-01"
  },
  "dfii10": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:44+00:00",
+  "last_fetch": "2026-12-19T15:52:54+00:00",
   "last_obs": "2026-12-17"
  },
  "drtscilm": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:41+00:00",
+  "last_fetch": "2026-12-19T15:52:51+00:00",
   "last_obs": "2026-10-01"
  },
  "dtwexbgs": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:46+00:00",
+  "last_fetch": "2026-12-19T15:52:56+00:00",
   "last_obs": "2026-12-11"
  },
  "dtwexm": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:46+00:00",
+  "last_fetch": "2026-12-19T15:52:56+00:00",
   "last_obs": "2019-12-31"
  },
  "fedfunds": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:43+00:00",
+  "last_fetch": "2026-12-19T15:52:53+00:00",
   "last_obs": "2026-11-01"
  },
  "gdp": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:40+00:00",
+  "last_fetch": "2026-12-19T15:52:50+00:00",
   "last_obs": "2026-07-01"
  },
  "jtsjol": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:49+00:00",
+  "last_fetch": "2026-12-19T15:52:58+00:00",
   "last_obs": "2026-10-01"
  },
  "m2sl": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:42+00:00",
+  "last_fetch": "2026-12-19T15:52:51+00:00",
   "last_obs": "2026-10-01"
  },
  "margin_debt": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:53+00:00",
+  "last_fetch": "2026-12-19T15:53:03+00:00",
   "last_obs": "2026-05-01"
  },
  "ncbeilq027s": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:40+00:00",
+  "last_fetch": "2026-12-19T15:52:49+00:00",
   "last_obs": "2026-07-01"
  },
  "payems": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:48+00:00",
+  "last_fetch": "2026-12-19T15:52:58+00:00",
   "last_obs": "2026-11-01"
  },
  "ppiaco": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:48+00:00",
+  "last_fetch": "2026-12-19T15:52:58+00:00",
   "last_obs": "2026-11-01"
  },
  "rrpontsyd": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:43+00:00",
+  "last_fetch": "2026-12-19T15:52:53+00:00",
   "last_obs": "2026-12-18"
  },
  "rsp": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:49+00:00",
+  "last_fetch": "2026-12-19T15:52:59+00:00",
   "last_obs": "2026-12-18"
  },
  "sahmrealtime": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:46+00:00",
+  "last_fetch": "2026-12-19T15:52:56+00:00",
   "last_obs": "2026-11-01"
  },
  "shiller_cape": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:52+00:00",
+  "last_fetch": "2026-12-19T15:53:02+00:00",
   "last_obs": "2026-07-01"
  },
  "spx": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:49+00:00",
+  "last_fetch": "2026-12-19T15:52:59+00:00",
   "last_obs": "2026-12-17"
  },
  "spy": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:49+00:00",
+  "last_fetch": "2026-12-19T15:52:59+00:00",
   "last_obs": "2026-12-18"
  },
  "t10y2y": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:45+00:00",
+  "last_fetch": "2026-12-19T15:52:55+00:00",
   "last_obs": "2026-12-18"
  },
  "t10y3m": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:45+00:00",
+  "last_fetch": "2026-12-19T15:52:55+00:00",
   "last_obs": "2026-12-18"
  },
  "unrate": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:48+00:00",
+  "last_fetch": "2026-12-19T15:52:58+00:00",
   "last_obs": "2026-11-01"
  },
  "usrec": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:47+00:00",
+  "last_fetch": "2026-12-19T15:52:57+00:00",
   "last_obs": "2026-11-01"
  },
  "vixcls": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:46+00:00",
+  "last_fetch": "2026-12-19T15:52:55+00:00",
   "last_obs": "2026-12-17"
  },
  "walcl": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:42+00:00",
+  "last_fetch": "2026-12-19T15:52:52+00:00",
   "last_obs": "2026-12-16"
  },
  "wtregen": {
   "error": null,
   "fetch_ok": true,
-  "last_fetch": "2026-12-19T00:38:42+00:00",
+  "last_fetch": "2026-12-19T15:52:52+00:00",
   "last_obs": "2026-12-16"
  }
 }
