@@ -102206,3 +102206,13 @@ date,window,pillar,score
 2026-12-30,rolling20y,macro,9.86
 2026-12-30,rolling20y,sentiment,37.35
 2026-12-30,rolling20y,valuation,98.89
+2026-12-31,full,leverage,76.58
+2026-12-31,full,liquidity,49.42
+2026-12-31,full,macro,9.76
+2026-12-31,full,sentiment,37.65
+2026-12-31,full,valuation,99.3
+2026-12-31,rolling20y,leverage,57.3
+2026-12-31,rolling20y,liquidity,46.42
+2026-12-31,rolling20y,macro,10.04
+2026-12-31,rolling20y,sentiment,37.95
+2026-12-31,rolling20y,valuation,98.89
